@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
-import '../models/movie.dart';
+import '../models/movie_model.dart';
+import '../screens/movie_detail_screen.dart';
 
 class MovieCard extends StatelessWidget {
   final Movie movie; // Recibe la película que va a mostrar
@@ -11,7 +12,14 @@ class MovieCard extends StatelessWidget {
     // GestureDetector nos permite detectar clics para cuando se vaya a ver los detalles de cada peli
     return GestureDetector(
       onTap: () {
-        print('Clic en ${movie.title}'); // paa ver si funciona
+        // Navigator.push empuja una nueva pantalla encima de la actual
+        Navigator.push(
+          context,
+          MaterialPageRoute(
+            // Le pasamos la película a la nueva pantalla
+            builder: (context) => MovieDetailScreen(movie: movie),
+          ),
+        );
       },
       child: Card(
         elevation: 4, // como el boxshadown e css

@@ -1,7 +1,7 @@
 import 'dart:convert';
 import 'package:http/http.dart' as http;
 import 'package:flutter_dotenv/flutter_dotenv.dart';
-import '../models/movie.dart';
+import '../models/movie_model.dart';
 
 class MovieService {
   static const String _baseUrl = 'https://www.omdbapi.com/';

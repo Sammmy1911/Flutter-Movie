@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import '../models/movie.dart';
+import '../models/movie_model.dart';
 import '../services/movie_service.dart';
 
 class MovieProvider extends ChangeNotifier { //es una clase de Flutter que sabe "avisar" 
