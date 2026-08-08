@@ -1,6 +1,5 @@
 import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
-// Asegúrate de que esta ruta coincida con donde tienes tu provider:
 import '../providers/movie_provider.dart'; 
 import '../widgets/movie_card.dart';
 
@@ -12,7 +11,7 @@ class HomeScreen extends StatefulWidget {
 }
 
 class _HomeScreenState extends State<HomeScreen> {
-  // 1. Creamos el controlador que "escuchará" lo que escriba el usuario
+  // Creamos el controlador que "escuchará" lo que escriba el usuario
   final TextEditingController _searchController = TextEditingController();
 
   // limpia el controlador cuando la pantalla se destruye
@@ -34,7 +33,7 @@ class _HomeScreenState extends State<HomeScreen> {
 
   @override
   Widget build(BuildContext context) {
-    // 2. Aquí escuchamos los cambios visuales (loading, la lista de películas, etc)
+    // Aquí escuchamos los cambios visuales (loading, la lista de películas, etc)
     final movieProvider = Provider.of<MovieProvider>(context);
 
     return Scaffold(
